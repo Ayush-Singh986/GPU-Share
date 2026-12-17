@@ -9,7 +9,7 @@ from pptx.dml.color import RGBColor
 from pptx.enum.text import PP_ALIGN, MSO_ANCHOR
 from pptx.enum.shapes import MSO_SHAPE
 
-SHOT = os.environ.get("SHOT_DIR", "test/e2e/ux/out")  # 콘솔 캡처 (test/e2e/ux/screenshots.js 출력)
+SHOT = os.environ.get("SHOT_DIR", "test/e2e/ux/out")  # Console screenshots (from test/e2e/ux/screenshots.js output)
 
 # Palette, matching the landing page in docs/gshare.html.
 BG    = RGBColor(0x0B,0x10,0x20)
@@ -61,14 +61,14 @@ def tb(s, x,y,w,h, lines, size=18, color=FG, bold=False, align=PP_ALIGN.LEFT,
     return bx
 
 def header(s, title, kicker, accent=TEAL):
-    box(s, 0,0, SW, SH, BG)                 # 본문 슬라이드는 다크 배경 통일
-    box(s, 0,0, Inches(0.16), SH, accent)   # 좌측 액센트 바
+    box(s, 0,0, SW, SH, BG)                 # Main slides use dark background
+    box(s, 0,0, Inches(0.16), SH, accent)   # Left accent bar
     tb(s, Inches(0.7), Inches(0.5), Inches(12), Inches(0.4),
        [(kicker.upper(),{"size":13,"color":accent,"bold":True})])
     tb(s, Inches(0.7), Inches(0.85), Inches(12.1), Inches(0.95),
        [(title,{"size":30,"color":WHITE,"bold":True})])
     tb(s, Inches(0.7), Inches(7.06), Inches(11), Inches(0.35),
-       [("GShare · 쿠버네티스 GPU 공유 플랫폼",{"size":10,"color":MUTED})])
+       [("GShare · Kubernetes GPU Sharing Platform",{"size":10,"color":MUTED})])
 
 def shot(s, fname, x, y, w, label, sub):
     # Place a 1440x900 console screenshot inside a browser frame, with a caption underneath.
@@ -76,8 +76,8 @@ def shot(s, fname, x, y, w, label, sub):
     imgh = Emu(int(imgw * 900 / 1440))
     barh = Inches(0.30)
     fh = barh + imgh + Inches(0.1)
-    box(s, x, y, w, fh, CARD, LINE, 1.25, True)        # 프레임
-    box(s, x+Inches(0.03), y+Inches(0.03), w-Inches(0.06), barh, BG2)  # 타이틀 바
+    box(s, x, y, w, fh, CARD, LINE, 1.25, True)        # Frame
+    box(s, x+Inches(0.03), y+Inches(0.03), w-Inches(0.06), barh, BG2)  # Title bar
     for i,c in enumerate([RGBColor(0xFF,0x5F,0x57),RGBColor(0xFE,0xBC,0x2E),RGBColor(0x28,0xC8,0x40)]):
         d=s.shapes.add_shape(MSO_SHAPE.OVAL, x+Inches(0.18)+Inches(0.2)*i, y+Inches(0.11), Inches(0.1), Inches(0.1))
         d.fill.solid(); d.fill.fore_color.rgb=c; d.line.fill.background(); d.shadow.inherit=False
@@ -92,11 +92,11 @@ tb(s, Inches(0.9), Inches(0.9), Inches(11.5), Inches(0.5),
    [("KUBERNETES GPU SHARING PLATFORM",{"size":15,"color":TEAL,"bold":True})])
 tb(s, Inches(0.9), Inches(1.7), Inches(11.7), Inches(2.0),
    [("GShare",{"size":62,"color":WHITE,"bold":True}),
-    ("하나의 GPU 클러스터를 조직 전체가 나눠 씁니다",{"size":28,"color":BRAND,"bold":True})])
+    ("Use a single GPU cluster across your entire organization",{"size":28,"color":BRAND,"bold":True})])
 tb(s, Inches(0.9), Inches(4.05), Inches(11.5), Inches(1.1),
    [("여러 조직·부서·사용자가 하나의 GPU 클러스터를 분할(fractional)·전용(exclusive)으로 나눠 쓰고,",{"size":18,"color":RGBColor(0xCF,0xD6,0xF5)}),
     ("크레딧으로 과금·관리하는 GPU 공유 플랫폼.",{"size":18,"color":RGBColor(0xCF,0xD6,0xF5)})])
-chips=["분할·전용 혼용","크레딧 기반 과금","유휴 GPU 자동 회수","멀티 클러스터 연동"]
+chips=["Hybrid fractional/exclusive","Credit-based billing","Automatic idle GPU recovery","Multi-cluster integration"]
 x=Inches(0.9)
 for c in chips:
     units=sum(1.0 if ('가'<=ch<='힣') else 0.55 for ch in c)  # 한글은 넓게, 영문·공백··는 좁게
@@ -111,34 +111,34 @@ tb(s, Inches(0.9), Inches(6.6), Inches(11), Inches(0.4),
      {"size":15,"color":MUTED})])
 
 # ───────────────────────── 2. Problem versus approach ─────────────────────────
-s=slide(); header(s,"GPU는 비싼데, 늘 누군가는 놀고 있습니다","왜 필요한가",ACCENT)
+s=slide(); header(s,"GPUs are expensive, but someone is always idle","Why it's needed",ACCENT)
 # Problem panel
 box(s, Inches(0.7), Inches(2.0), Inches(5.8), Inches(4.6), RGBColor(0x2A,0x16,0x24), RGBColor(0x5A,0x27,0x42), 1.5, True)
 tb(s, Inches(1.0), Inches(2.2), Inches(5.3), Inches(0.5), [("기존 방식의 한계",{"size":20,"color":RED,"bold":True})])
-prob=["1인 1카드 전용 할당 → 점유 시간 대부분 GPU 유휴",
-      "단순 time-slicing·분할은 비용 귀속·한도 관리가 없음",
-      "유휴 세션이 카드를 붙잡아 대기열만 길어짐",
-      "부서·조직별 예산 통제·감사 추적이 어려움",
-      "큰 작업이 들어갈 빈 카드가 조각나 사라짐(단편화)"]
+prob=["1-card dedicated allocation → most of the time GPU is idle",
+      "Simple time-slicing/fractionation lacks cost attribution and limit management",
+      "Idle sessions hold onto cards, only making the queue longer",
+      "Difficult to control budgets and audit trails by department/organization",
+      "Empty cards for large tasks get fragmented and disappear (fragmentation)"]
 tb(s, Inches(1.0), Inches(2.75), Inches(5.3), Inches(3.7),
    [("✕  "+p,{"size":16,"color":RGBColor(0xDD,0xE3,0xF7)}) for p in prob], space=11)
 # Approach panel
 box(s, Inches(6.85), Inches(2.0), Inches(5.8), Inches(4.6), RGBColor(0x13,0x26,0x24), RGBColor(0x22,0x56,0x4F), 1.5, True)
 tb(s, Inches(7.15), Inches(2.2), Inches(5.3), Inches(0.5), [("GShare의 접근",{"size":20,"color":TEAL,"bold":True})])
-sol=["분할·전용을 한 클러스터에서 혼용",
-     "점유율(occupancy) 기반 과금 — 쓴 만큼 크레딧 차감",
-     "유휴 GPU는 자동 일시정지로 즉시 회수, 작업은 보존",
-     "계층 크레딧·예산 게이트·자원 정책으로 한도 관리",
-     "점유율을 고려한 bin-packing으로 빈 카드 보존"]
+sol=["Mix fractional and exclusive allocation in a single cluster",
+     "Billing based on utilization (occupancy) — deduct credits for what you use",
+     "Immediately recover idle GPUs via automatic pause, preserving the workload",
+     "Limit management with hierarchical credits, budget gates, and resource policies",
+     "Preserve empty cards with bin-packing considering utilization"]
 tb(s, Inches(7.15), Inches(2.75), Inches(5.3), Inches(3.7),
    [("✓  "+p,{"size":16,"color":RGBColor(0xDD,0xE3,0xF7)}) for p in sol], space=11)
 
 # ───────────────────────── 3. Value ─────────────────────────
-s=slide(); header(s,"한눈에 보는 GShare","핵심 가치",TEAL)
-stats=[("2가지 모드","분할 vGPU · 전용 풀카드",BRAND),
-       ("4계층 크레딧","시스템 → 조직 → 부서 → 개인",TEAL),
-       ("유휴 자동 회수","idle GPU 자동 일시정지",ACCENT),
-       ("멀티 클러스터","외부 GPU 클러스터 연동",RED)]
+s=slide(); header(s,"GShare at a Glance","Core value",TEAL)
+stats=[("Two modes","Fractional vGPU · Full card dedicated",BRAND),
+       ("4-tier credits","System → Organization → Department → Individual",TEAL),
+       ("Automatic idle recovery","Automatic pause of idle GPU",ACCENT),
+       ("Multi-cluster","External GPU cluster integration",RED)]
 w=Inches(2.85); gap=Inches(0.25); x=Inches(0.7)
 for big,sub,col in stats:
     box(s, x, Inches(2.2), w, Inches(2.3), CARD, LINE, rounded=True)
@@ -150,12 +150,12 @@ for big,sub,col in stats:
     x += w + gap
 box(s, Inches(0.7), Inches(5.0), Inches(11.92), Inches(1.5), BG2, LINE, rounded=True)
 tb(s, Inches(1.1), Inches(5.2), Inches(11.2), Inches(1.2),
-   [("실제 GPU 분할은 HAMi(분할 vGPU)와 전용 풀카드가 맡고,",{"size":19,"color":FG}),
-    ("GShare는 그 위에서 배치·과금·회수·권한을 하나의 콘솔로 통합 운영합니다.",{"size":19,"color":WHITE,"bold":True})],
+   [("Actual GPU splitting is handled by HAMi (fractional vGPU) and full-card dedicated mode,",{"size":19,"color":FG}),
+    ("GShare integrates scheduling, billing, recovery, and permissions into a single console.",{"size":19,"color":WHITE,"bold":True})],
    anchor=MSO_ANCHOR.MIDDLE)
 
 # ───────────────────────── 4. Features ─────────────────────────
-s=slide(); header(s,"분할 위에 얹은 운영 지능","핵심 기능",BRAND)
+s=slide(); header(s,"Operational intelligence on fractional allocation","Core features",BRAND)
 feats=[("점유율을 고려한 bin-packing","VRAM·코어 두 축의 잔여를 함께 보는 best-fit 배치. 빈 카드를 보존해 전용·대형 작업 수용력 유지.",BRAND),
        ("유휴 자동 일시정지","유휴(util≈0) 세션을 종료가 아닌 자동 일시정지로 회수. 세션·볼륨·크레딧은 보존, 언제든 재개.",TEAL),
        ("무손실 일시정지","cuda-checkpoint로 GPU 메모리 상태를 보존한 채 카드를 반환하고 재개 시 그대로 복원. 모델 재로딩 비용 0.",ACCENT),

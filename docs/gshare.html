@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GShare — 쿠버네티스 GPU 공유 플랫폼</title>
-<meta name="description" content="여러 조직·부서·사용자가 하나의 GPU 클러스터를 분할(fractional)·전용(exclusive)으로 나눠 쓰고, 크레딧으로 과금·관리하는 GPU 공유 플랫폼.">
+<title>GShare — Kubernetes GPU Sharing Platform</title>
+<meta name="description" content="A GPU sharing platform where multiple organizations, departments, and users share a single GPU cluster with fractional/exclusive allocation and manage usage with credits.">
 <style>
   :root{
     --bg:#0b1020; --bg2:#121933; --card:#161e3d; --line:#26305a;
@@ -139,11 +139,11 @@
       GShare
     </div>
     <div class="navlinks">
-      <a href="#problem">문제</a>
-      <a href="#features">핵심 기능</a>
-      <a href="#how">동작 방식</a>
-      <a href="#arch">아키텍처</a>
-      <a href="#roles">역할</a>
+      <a href="#problem">Problem</a>
+      <a href="#features">Core features</a>
+      <a href="#how">How it works</a>
+      <a href="#arch">Architecture</a>
+      <a href="#roles">Roles</a>
     </div>
   </div>
 </nav>
@@ -173,30 +173,30 @@
 
 <section id="problem">
   <div class="wrap">
-    <div class="eyebrow">왜 필요한가</div>
-    <h2>GPU는 비싼데, 늘 누군가는 놀고 있습니다</h2>
-    <p class="sub">전용 할당은 단순하지만 활용률이 낮고, 단순 분할은 비용·한도·회수를 통제하지 못합니다.
-      GShare는 분할 기술(HAMi) 위에서 운영 문제를 해결합니다.</p>
+    <div class="eyebrow">Why it's needed</div>
+    <h2>GPUs are expensive, but someone is always idle</h2>
+    <p class="sub">Dedicated allocation is simple but has low utilization, while simple fractionation cannot control cost, limits, and recovery.
+      GShare solves operational problems on top of fractional technology (HAMi).</p>
 
     <div class="ps">
       <div class="panel problem">
-        <h3>🔻 기존 방식의 한계</h3>
+        <h3>🔻 Limitations of existing approaches</h3>
         <ul>
-          <li>1인 1카드 전용 할당 → 점유 시간 대부분 GPU 유휴</li>
-          <li>단순 time-slicing/분할은 비용 귀속·한도 관리가 없음</li>
-          <li>유휴 세션이 카드를 붙잡아 대기열만 길어짐</li>
-          <li>부서·조직별 예산 통제와 감사 추적이 어려움</li>
-          <li>큰 작업이 들어갈 빈 카드가 조각나 사라짐(단편화)</li>
+          <li>1-card dedicated allocation → most of the time GPU is idle</li>
+          <li>Simple time-slicing/fractionation lacks cost attribution and limit management</li>
+          <li>Idle sessions hold onto cards, only making the queue longer</li>
+          <li>Difficult to control budgets and audit trails by department/organization</li>
+          <li>Empty cards for large tasks get fragmented and disappear (fragmentation)</li>
         </ul>
       </div>
       <div class="panel solution">
-        <h3>🔼 GShare의 접근</h3>
+        <h3>🔼 GShare's approach</h3>
         <ul>
-          <li>분할(fractional)·전용(exclusive)을 한 클러스터에서 혼용</li>
-          <li>점유율(occupancy) 기반 과금 — 쓴 만큼 크레딧 차감</li>
-          <li>유휴 GPU는 자동 일시정지로 즉시 회수, 작업은 보존</li>
-          <li>계층 크레딧·예산 게이트·자원 정책으로 한도 관리</li>
-          <li>점유율을 고려한 bin-packing으로 빈 카드 보존</li>
+          <li>Mix fractional (fractional) and exclusive (exclusive) allocation in a single cluster</li>
+          <li>Billing based on utilization (occupancy) — deduct credits for what you use</li>
+          <li>Immediately recover idle GPUs via automatic pause, preserving the workload</li>
+          <li>Limit management with hierarchical credits, budget gates, and resource policies</li>
+          <li>Preserve empty cards with bin-packing considering utilization</li>
         </ul>
       </div>
     </div>

@@ -36,19 +36,19 @@ if not TOKEN:
     sys.exit("GSHARE_ADMIN_TOKEN is required: a super_admin access token.")
 
 ORG = "Nexus AI Lab"
-GROUPS = ["비전팀", "NLP팀"]
+GROUPS = ["Vision Team", "NLP Team"]
 # (email, name, group, initial_role). Jieun is promoted to org_admin separately, below.
 USERS = [
-    ("jieun@example.com",   "이지은", "비전팀", "member"),
-    ("minjun@example.com",  "박민준", "비전팀", "group_admin"),
-    ("haneul@example.com",  "정하늘", "NLP팀",  "group_admin"),
-    ("seoyeon@example.com", "김서연", "비전팀", "member"),
-    ("dohyun@example.com",  "이도현", "비전팀", "member"),
-    ("woojin@example.com",  "최우진", "NLP팀",  "member"),
+    ("jieun@example.com",   "Jieun Lee", "Vision Team", "member"),
+    ("minjun@example.com",  "Minjun Park", "Vision Team", "group_admin"),
+    ("haneul@example.com",  "Haneul Jeong", "NLP Team",  "group_admin"),
+    ("seoyeon@example.com", "Seoyeon Kim", "Vision Team", "member"),
+    ("dohyun@example.com",  "Dohyun Lee", "Vision Team", "member"),
+    ("woojin@example.com",  "Woojin Choi", "NLP Team",  "member"),
 ]
 ORG_ADMIN_EMAIL = "jieun@example.com"
 ORG_TOPUP = 50000                                   # system to organization
-GROUP_ALLOC = {"비전팀": 20000, "NLP팀": 15000}        # organization to group
+GROUP_ALLOC = {"Vision Team": 20000, "NLP Team": 15000}        # organization to group
 USER_ALLOC = {"seoyeon@example.com": 3000, "dohyun@example.com": 2000, "woojin@example.com": 2500}  # group to individual
 
 

@@ -21,9 +21,9 @@ from tests.fkseed import seed
 
 
 async def _seed(db):
-    org = Organization(id=ids.new("org"), name="SW융합대학", timezone="Asia/Seoul")
-    grp = Project(id=ids.new("group"), org_id=org.id, name="컴퓨터공학과")
-    other = Project(id=ids.new("group"), org_id=ids.new("org"), name="다른조직학과")
+    org = Organization(id=ids.new("org"), name="SW Convergence College", timezone="Asia/Seoul")
+    grp = Project(id=ids.new("group"), org_id=org.id, name="Department of Computer Science and Engineering")
+    other = Project(id=ids.new("group"), org_id=ids.new("org"), name="OtherDepartment")
     user_id = ids.new("user")
     wallet = CreditWallet(id=ids.new("wallet"), owner_type="user", owner_id=user_id,
                           balance=Decimal("100"), reserved=Decimal("0"))

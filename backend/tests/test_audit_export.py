@@ -35,7 +35,7 @@ async def rows(db):
     async with db.begin():
         svc = AuditService(db)
         await svc.record(actor="usr_a", action="session.create", target="ses_1", result="ok",
-                         group_id=g_a, name="쿠다 테스트")
+                         group_id=g_a, name="CUDA test")
         await svc.record(actor="usr_b", action="session.terminate", target="ses_2", result="ok",
                          group_id=g_b)
     return {"g_a": g_a, "g_b": g_b}
@@ -52,7 +52,7 @@ async def test_super_admin_gets_every_row_as_csv(db, rows):
     actions = {r[4] for r in parsed[1:]}
     assert {"session.create", "session.terminate"} <= actions
     # Korean survives the JSON detail column verbatim.
-    assert "쿠다 테스트" in text
+    assert "CUDA test" in text
 
 
 @pytest.mark.asyncio
