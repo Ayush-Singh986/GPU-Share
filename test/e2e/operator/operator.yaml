@@ -1,6 +1,6 @@
 # The GShare operator, as deployed for testing: it watches GShareSession resources and creates the
 # session pod, service, and ingress.
-# deploy.sh rewrites docker.io/boanlab/gshare-operator:latest to ${REGISTRY}/${ORG}/…:${TAG}.
+# deploy.sh rewrites docker.io/Ayush-Singh986/gshare-operator:latest to ${REGISTRY}/${ORG}/…:${TAG}.
 ---
 apiVersion: v1
 kind: ServiceAccount
@@ -45,7 +45,7 @@ spec:
       serviceAccountName: gshare-operator
       containers:
         - name: manager
-          image: docker.io/boanlab/gshare-operator:latest
+          image: docker.io/Ayush-Singh986/gshare-operator:latest
           imagePullPolicy: Always
           args:
             - --session-namespace=gshare-sessions

@@ -83,5 +83,5 @@ Initial public shape of the platform:
 - Helm chart covering an all-in-one install, a production install against externally
   managed datastores, and a data-plane-only install attached to an external control plane.
 
-[Unreleased]: https://github.com/boanlab/gShare/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/boanlab/gShare/releases/tag/v0.1.0
+[Unreleased]: https://github.com/Ayush-Singh986/gShare/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/Ayush-Singh986/gShare/releases/tag/v0.1.0

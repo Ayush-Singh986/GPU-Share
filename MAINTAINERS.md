@@ -1,10 +1,10 @@
 # Maintainers
 
-GShare is developed at [BoanLab](https://github.com/boanlab), Dankook University.
+GShare is developed at [Ayush-Singh986](https://github.com/Ayush-Singh986), Dankook University.
 
 | Name | GitHub | Area |
 |---|---|---|
-| Jaehyun Nam | [@namjh](https://github.com/boanlab) | Overall project, control plane, operator |
+| Ayush-Singh986 | [@namjh](https://github.com/Ayush-Singh986) | Overall project, control plane, operator |
 
 Maintainers review pull requests, cut releases, and handle security reports sent to
 <namjh@dankook.ac.kr>.
@@ -17,7 +17,7 @@ maintainer. Nomination and approval happen in a public issue.
 
 ## Areas
 
-Ownership is advisory â€” it tells you who to ping, not who is allowed to change what.
+Ownership is advisory — it tells you who to ping, not who is allowed to change what.
 
 | Path | Owner |
 |---|---|

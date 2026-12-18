@@ -6,7 +6,7 @@
 DOCKER     ?= docker
 COMPOSE    ?= docker compose
 REGISTRY   ?= docker.io
-ORG        ?= boanlab
+ORG        ?= Ayush-Singh986
 TAG        ?= latest
 PLATFORM   ?= linux/amd64
 NOCACHE    ?=

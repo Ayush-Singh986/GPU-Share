@@ -2,7 +2,7 @@
 set -euo pipefail
 # Build the catalog session images, and optionally push them.
 #   ./build.sh             # build all four images
-#   REG=myreg ./build.sh   # registry namespace (default: boanlab)
+#   REG=myreg ./build.sh   # registry namespace (default: Ayush-Singh986)
 #   REG=10.0.0.5:5000 ./build.sh push   # push to a LAN registry instead of Docker Hub
 #                                       # (plain HTTP: add it to the build host's docker
 #                                       #  "insecure-registries" first; the login check is skipped)
@@ -14,7 +14,7 @@ set -euo pipefail
 # independent of one another. The build context is this directory, so session-base/entrypoint.sh can
 # be shared.
 cd "$(dirname "$0")"                       # build/images
-REG="${REG:-boanlab}"
+REG="${REG:-Ayush-Singh986}"
 REPO="${REPO:-$REG/gshare-session}"
 AGENT="${AGENT:-$REG/gshare-lossless-agent:latest}"   # the lossless-pause node agent (CRIU + cuda-checkpoint)
 MIGAGENT="${MIGAGENT:-$REG/gshare-mig-agent:latest}"  # the MIG-mode node agent (nvidia-smi -mig)

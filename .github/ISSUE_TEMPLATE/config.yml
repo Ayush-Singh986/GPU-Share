@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Questions and discussion
-    url: https://github.com/boanlab/gShare/discussions
+    url: https://github.com/Ayush-Singh986/gShare/discussions
     about: Usage questions, deployment help, and design discussion.
   - name: Security vulnerability
-    url: https://github.com/boanlab/gShare/security/advisories/new
+    url: https://github.com/Ayush-Singh986/gShare/security/advisories/new
     about: Report privately. Please do not open a public issue.

@@ -16,10 +16,10 @@ const config: Config = {
   future: { v4: true },
 
   // Published as a project site: one per repository, so it does not use up the organization's
-  // single boanlab.github.io slot. The workflow overrides both when a fork builds a preview.
-  url: process.env.SITE_URL ?? 'https://boanlab.github.io',
+  // single Ayush-Singh986.github.io slot. The workflow overrides both when a fork builds a preview.
+  url: process.env.SITE_URL ?? 'https://Ayush-Singh986.github.io',
   baseUrl: siteBaseUrl,
-  organizationName: 'boanlab',
+  organizationName: 'Ayush-Singh986',
   projectName: 'gshare',
   trailingSlash: false,
 
@@ -57,7 +57,7 @@ const config: Config = {
         docs: {
           path: '../docs',
           sidebarPath: './sidebars.ts',
-          editUrl: 'https://github.com/boanlab/gshare/edit/main/',
+          editUrl: 'https://github.com/Ayush-Singh986/gshare/edit/main/',
           exclude: ['**/README.md~', 'paper/**', 'screenshots/**'],
         },
         blog: false,
@@ -77,7 +77,7 @@ const config: Config = {
         { type: 'docSidebar', sidebarId: 'operations', position: 'left', label: 'Operations' },
         { type: 'docSidebar', sidebarId: 'reference', position: 'left', label: 'Reference' },
         { type: 'localeDropdown', position: 'right' },
-        { href: 'https://github.com/boanlab/gshare', label: 'GitHub', position: 'right' },
+        { href: 'https://github.com/Ayush-Singh986/gshare', label: 'GitHub', position: 'right' },
       ],
     },
     footer: {
@@ -95,8 +95,8 @@ const config: Config = {
         {
           title: 'Project',
           items: [
-            { label: 'GitHub', href: 'https://github.com/boanlab/gshare' },
-            { label: 'Helm chart', href: 'https://github.com/boanlab/gshare/tree/main/charts/gshare' },
+            { label: 'GitHub', href: 'https://github.com/Ayush-Singh986/gshare' },
+            { label: 'Helm chart', href: 'https://github.com/Ayush-Singh986/gshare/tree/main/charts/gshare' },
           ],
         },
       ],

@@ -25,7 +25,7 @@ The canonical registry host is registry.gshare.internal.
 A repository that already names its own registry is used as it stands. Only a bare name like
 "gshare-backend" is prefixed with global.imageRegistry. Without this, pointing one image at another
 registry (the agent is pulled from the LAN registry, not Docker Hub) renders
-"docker.io/boanlab/10.10.0.162:5000/gshare-agent" and the pod fails with InvalidImageName.
+"docker.io/Ayush-Singh986/10.10.0.162:5000/gshare-agent" and the pod fails with InvalidImageName.
 A first path segment carrying a dot or a colon is a host, which is the rule the OCI reference
 grammar itself uses; "localhost" is the one host without either.
 */ -}}

@@ -55,7 +55,7 @@ tagged **My image** in the wizard.
 
 ## Seeded images
 
-With `api.seedSessionImages` (the default) the catalog seeds `boanlab/gshare-session` for the
+With `api.seedSessionImages` (the default) the catalog seeds `Ayush-Singh986/gshare-session` for the
 CUDA 12.4/12.5 line and the Blackwell 12.8/12.9 line at startup. Those tags exist on Docker Hub
 only after the publish workflow has run for a release.
 

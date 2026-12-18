@@ -15,7 +15,7 @@ release; older tags are not patched.
 Do not open a public issue.
 
 Report privately through
-[GitHub Security Advisories](https://github.com/boanlab/gShare/security/advisories/new),
+[GitHub Security Advisories](https://github.com/Ayush-Singh986/gShare/security/advisories/new),
 or by email to <namjh@dankook.ac.kr>.
 
 Please include the affected component (`gshare-api`, `gshare-worker`,

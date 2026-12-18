@@ -5,7 +5,7 @@
 # receives plain HTTP on :30080.
 # For production against external CloudNativePG, Redis, and external-secrets, use dockerhub.yaml.
 global:
-  imageRegistry: docker.io/boanlab
+  imageRegistry: docker.io/Ayush-Singh986
   imagePullSecrets: []          # the images are public
   # The domain (domains.console) and the administrator identity (bootstrapAdmin) live in
   # domain.yaml, which is not committed. Do not put real values here.
@@ -33,7 +33,7 @@ bootstrapLocalCluster: true
 operator:
   # Node agent for in-place yield, borrowing, and graceful demotion, using cuda-checkpoint and CRIU.
   # On a node that does not qualify, pause falls back to cold.
-  losslessAgentImage: docker.io/boanlab/gshare-lossless-agent:latest
+  losslessAgentImage: docker.io/Ayush-Singh986/gshare-lossless-agent:latest
   # The lend-guard ValidatingWebhook, enforcing the borrow invariants at admission with
   # failurePolicy=Ignore.
   webhook:

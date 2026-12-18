@@ -1,6 +1,6 @@
 # The lightweight backend stack — api, worker, Postgres, Redis — for exercising the API, credits, and
 # the queue.
-# deploy.sh rewrites docker.io/boanlab/gshare-backend:latest to ${REGISTRY}/${ORG}/…:${TAG}.
+# deploy.sh rewrites docker.io/Ayush-Singh986/gshare-backend:latest to ${REGISTRY}/${ORG}/…:${TAG}.
 # api and worker run the same image with different commands, are not pinned to a node, and read
 # GSHARE_-prefixed environment variables.
 ---
@@ -111,7 +111,7 @@ spec:
       serviceAccountName: gshare-api
       initContainers:
         - name: migrate
-          image: docker.io/boanlab/gshare-backend:latest
+          image: docker.io/Ayush-Singh986/gshare-backend:latest
           imagePullPolicy: Always
           command:
             - sh
@@ -147,7 +147,7 @@ spec:
               valueFrom: { secretKeyRef: { name: gshare-jwt-signing, key: private.pem } }
       containers:
         - name: api
-          image: docker.io/boanlab/gshare-backend:latest
+          image: docker.io/Ayush-Singh986/gshare-backend:latest
           imagePullPolicy: Always
           command: ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "8000"]
           env: *beenv
@@ -186,7 +186,7 @@ spec:
       serviceAccountName: gshare-api
       containers:
         - name: worker
-          image: docker.io/boanlab/gshare-backend:latest
+          image: docker.io/Ayush-Singh986/gshare-backend:latest
           imagePullPolicy: Always
           command: ["python", "-m", "app.workers.runner"]
           env:

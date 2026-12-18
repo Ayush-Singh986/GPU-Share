@@ -1,8 +1,8 @@
-# Values overlay for a production deployment from the public Docker Hub images under boanlab.
+# Values overlay for a production deployment from the public Docker Hub images under Ayush-Singh986.
 #   helm upgrade -i gshare ./charts/gshare -f deploy/values/dockerhub.yaml
 # The images are public, so no imagePullSecrets are needed.
 global:
-  imageRegistry: docker.io/boanlab
+  imageRegistry: docker.io/Ayush-Singh986
   imagePullSecrets: []
 
 images:

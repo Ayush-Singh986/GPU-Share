@@ -10,7 +10,7 @@
 #             cluster registered with the control plane by kubeconfig, so the api can apply
 #             GShareSession resources to it. See docs/getting-started.md.
 global:
-  imageRegistry: docker.io/boanlab
+  imageRegistry: docker.io/Ayush-Singh986
   imagePullSecrets: []          # the images are public
   domains:
     # The operator's --session-domain is this cluster's session ingress domain, serving /proxy/{cr}.
@@ -44,7 +44,7 @@ operator:
   # real quota and every access mode. Leave unset to stay on the cluster default (local-path).
   # volumeStorageClass: gshare-data
   # Node agent for in-place yield and borrowing; a node that does not qualify falls back to cold.
-  losslessAgentImage: docker.io/boanlab/gshare-lossless-agent:latest
+  losslessAgentImage: docker.io/Ayush-Singh986/gshare-lossless-agent:latest
   # The lend-guard ValidatingWebhook, so the borrow invariants are enforced at admission on a remote
   # cluster too.
   webhook:

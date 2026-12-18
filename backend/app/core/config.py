@@ -126,7 +126,7 @@ class Settings(BaseSettings):
     # operator only sees a node's root disk, which is not the ZFS pool the volumes live on; 0 =
     # unknown, and the panel then shows the storage nodes' disk, labeled as such.
     STORAGE_POOL_CAPACITY_GB: int = 0
-    # Seed the boanlab/gshare-session catalog images at startup. A site that serves session
+    # Seed the Ayush-Singh986/gshare-session catalog images at startup. A site that serves session
     # images from its own registry registers them by hand and turns this off, or the Docker Hub
     # references would sit next to the local ones and fail to pull.
     SEED_SESSION_IMAGES: bool = True

@@ -61,15 +61,15 @@ jobs:
             ## Container images
 
             ```
-            docker.io/boanlab/gshare-backend:${{ steps.version.outputs.version }}
-            docker.io/boanlab/gshare-operator:${{ steps.version.outputs.version }}
-            docker.io/boanlab/gshare-frontend:${{ steps.version.outputs.version }}
+            docker.io/Ayush-Singh986/gshare-backend:${{ steps.version.outputs.version }}
+            docker.io/Ayush-Singh986/gshare-operator:${{ steps.version.outputs.version }}
+            docker.io/Ayush-Singh986/gshare-frontend:${{ steps.version.outputs.version }}
             ```
 
             ## Install
 
             ```bash
             helm upgrade -i gshare \
-              https://github.com/boanlab/gShare/releases/download/${{ steps.version.outputs.tag }}/gshare-${{ steps.version.outputs.version }}.tgz \
+              https://github.com/Ayush-Singh986/gShare/releases/download/${{ steps.version.outputs.tag }}/gshare-${{ steps.version.outputs.version }}.tgz \
               -n gshare-system --create-namespace -f deploy/values/incluster.yaml
             ```

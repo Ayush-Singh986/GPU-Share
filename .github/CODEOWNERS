@@ -1,14 +1,14 @@
 # Default reviewers for everything not matched below.
-*                       @boanlab/gshare-maintainers
+*                       @Ayush-Singh986/gshare-maintainers
 
-/backend/               @boanlab/gshare-maintainers
-/operator/              @boanlab/gshare-maintainers
-/frontend/              @boanlab/gshare-maintainers
+/backend/               @Ayush-Singh986/gshare-maintainers
+/operator/              @Ayush-Singh986/gshare-maintainers
+/frontend/              @Ayush-Singh986/gshare-maintainers
 
 # Deployment surface and supply chain — changes here affect every operator of GShare.
-/charts/                @boanlab/gshare-maintainers
-/deploy/                @boanlab/gshare-maintainers
-/build/                 @boanlab/gshare-maintainers
-/.github/               @boanlab/gshare-maintainers
+/charts/                @Ayush-Singh986/gshare-maintainers
+/deploy/                @Ayush-Singh986/gshare-maintainers
+/build/                 @Ayush-Singh986/gshare-maintainers
+/.github/               @Ayush-Singh986/gshare-maintainers
 
-/docs/                  @boanlab/gshare-maintainers
+/docs/                  @Ayush-Singh986/gshare-maintainers

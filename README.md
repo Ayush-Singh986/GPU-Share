@@ -1,7 +1,7 @@
 # GShare
 
-[![CI](https://github.com/boanlab/gShare/actions/workflows/ci.yml/badge.svg)](https://github.com/boanlab/gShare/actions/workflows/ci.yml)
-[![Publish images](https://github.com/boanlab/gShare/actions/workflows/publish.yml/badge.svg)](https://github.com/boanlab/gShare/actions/workflows/publish.yml)
+[![CI](https://github.com/Ayush-Singh986/gShare/actions/workflows/ci.yml/badge.svg)](https://github.com/Ayush-Singh986/gShare/actions/workflows/ci.yml)
+[![Publish images](https://github.com/Ayush-Singh986/gShare/actions/workflows/publish.yml/badge.svg)](https://github.com/Ayush-Singh986/gShare/actions/workflows/publish.yml)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](./LICENSE)
 
 **A GPU sharing platform for interactive workloads on Kubernetes.**

@@ -85,7 +85,7 @@ function Quickstart() {
         <Reveal className={styles.revealItem} delay={90}>
           <pre className={styles.command}>
             <code>
-              <span className={styles.commandPrompt}>$</span> git clone https://github.com/boanlab/gshare{'\n'}
+              <span className={styles.commandPrompt}>$</span> git clone https://github.com/Ayush-Singh986/gshare{'\n'}
               <span className={styles.commandPrompt}>$</span> cd gshare{'\n'}
               <span className={styles.commandPrompt}>$</span> make compose-up{'\n'}
               <span className={styles.commandPrompt}>$</span> make smoke

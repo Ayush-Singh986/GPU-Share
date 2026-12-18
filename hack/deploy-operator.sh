@@ -23,7 +23,7 @@ CRD="${CRD:-${ROOT}/operator/config/crd/bases/gshare.io_gsharesessions.yaml}"
 : "${CLUSTER_ID:?CLUSTER_ID is required (the clu_... returned by registration)}"
 : "${SOT_ENDPOINT:?SOT_ENDPOINT is required (the control plane URL, e.g. https://gshare.example.com)}"
 : "${OPERATOR_TOKEN:?OPERATOR_TOKEN is required (the internal JWT; mint one with make compose-operator-token)}"
-IMAGE="${IMAGE:-docker.io/boanlab/gshare-operator:latest}"
+IMAGE="${IMAGE:-docker.io/Ayush-Singh986/gshare-operator:latest}"
 # SESSION_DOMAIN is the host of the session Ingress, and it *must* equal the control plane's
 # GSHARE_SESSION_DOMAIN, because the control plane builds the connect URLs from that domain. A
 # mismatch means the ingress host never matches and code-server, JupyterLab, and the terminal all

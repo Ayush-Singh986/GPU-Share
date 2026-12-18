@@ -21,7 +21,7 @@ permissions:
 env:
   REGISTRY: docker.io
   # Docker Hub namespace the images are published under.
-  NAMESPACE: boanlab
+  NAMESPACE: Ayush-Singh986
   # Adjust here to widen or narrow the published architectures.
   PLATFORMS: linux/amd64,linux/arm64
 
@@ -30,7 +30,7 @@ jobs:
     name: ${{ matrix.image }}
     runs-on: ubuntu-latest
     # Forks cannot read the Docker Hub secrets; skip rather than fail.
-    if: github.repository == 'boanlab/gShare'
+    if: github.repository == 'Ayush-Singh986/gShare'
     strategy:
       fail-fast: false
       matrix:

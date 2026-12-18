@@ -4,8 +4,8 @@
 # the result straight to Pages, so there is no gh-pages branch to keep in sync.
 #
 # Before the first run, an administrator has to set Settings → Pages → Source to "GitHub Actions"
-# on this repository. The site is then served at https://boanlab.github.io/gShare/ as a project
-# site, which is per-repository and does not occupy the organization's single boanlab.github.io.
+# on this repository. The site is then served at https://Ayush-Singh986.github.io/gShare/ as a project
+# site, which is per-repository and does not occupy the organization's single Ayush-Singh986.github.io.
 # Pages paths are case-sensitive, so the base path matches the repository name exactly.
 name: Docs site
 
@@ -30,7 +30,7 @@ concurrency:
   cancel-in-progress: false
 
 env:
-  SITE_URL: https://boanlab.github.io
+  SITE_URL: https://Ayush-Singh986.github.io
   SITE_BASE_URL: /gShare/
 
 jobs:
@@ -55,7 +55,7 @@ jobs:
       # Nothing here needs editing to preview a fork.
       - name: Resolve the site address
         run: |
-          if [ "$GITHUB_REPOSITORY" != "boanlab/gShare" ]; then
+          if [ "$GITHUB_REPOSITORY" != "Ayush-Singh986/gShare" ]; then
             owner="${GITHUB_REPOSITORY%%/*}"
             name="${GITHUB_REPOSITORY##*/}"
             echo "SITE_URL=https://${owner}.github.io" >> "$GITHUB_ENV"

@@ -23,7 +23,7 @@ permissions:
 jobs:
   chart-release:
     runs-on: ubuntu-latest
-    if: github.repository == 'boanlab/gShare'
+    if: github.repository == 'Ayush-Singh986/gShare'
     steps:
       - uses: actions/checkout@v7
         with:

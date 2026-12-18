@@ -22,7 +22,7 @@ Everything you need to do from a fresh clone, in order. There are two paths:
 ## 0. Clone and prerequisites
 
 ```bash
-git clone https://github.com/boanlab/gShare.git && cd gShare
+git clone https://github.com/Ayush-Singh986/gShare.git && cd gShare
 ```
 
 | Path | Requirements |
@@ -31,7 +31,7 @@ git clone https://github.com/boanlab/gShare.git && cd gShare
 | B. Real deployment | `kubectl` pointed at the target cluster, `helm` v3, and a Kubernetes cluster. For GPU sessions: the NVIDIA runtime, HAMi, a default StorageClass, and ingress-nginx |
 
 You do not need to build images. The components are published publicly as
-`boanlab/gshare-{backend,operator,frontend}:latest`. Build only when you have changed the
+`Ayush-Singh986/gshare-{backend,operator,frontend}:latest`. Build only when you have changed the
 code — see the appendix.
 
 ---

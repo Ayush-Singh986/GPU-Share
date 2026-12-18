@@ -3,7 +3,7 @@
 # image — only the `scheduler` binary changes). Deploy by swapping the vgpu-scheduler-extender
 # container image. See build/hami-fork/README.md.
 set -euo pipefail
-IMG="${IMG:-docker.io/boanlab/hami:v2.9.0-gshare}"
+IMG="${IMG:-docker.io/Ayush-Singh986/hami:v2.9.0-gshare}"
 ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 PATCH="$ROOT/build/hami-fork/0001-gshare-yield-borrow.patch"
 

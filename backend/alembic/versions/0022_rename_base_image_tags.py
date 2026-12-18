@@ -20,8 +20,8 @@ branch_labels = None
 depends_on = None
 
 _RENAMES = [
-    ("boanlab/gshare-session:ml-ubuntu24.04-cpu", "boanlab/gshare-session:ml-ubuntu24.04"),
-    ("boanlab/gshare-session:ml-cuda12.4-cudnn9-gpu", "boanlab/gshare-session:ml-cuda12.4-cudnn9"),
+    ("Ayush-Singh986/gshare-session:ml-ubuntu24.04-cpu", "Ayush-Singh986/gshare-session:ml-ubuntu24.04"),
+    ("Ayush-Singh986/gshare-session:ml-cuda12.4-cudnn9-gpu", "Ayush-Singh986/gshare-session:ml-cuda12.4-cudnn9"),
 ]
 
 

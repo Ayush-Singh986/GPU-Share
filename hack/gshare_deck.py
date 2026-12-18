@@ -318,7 +318,7 @@ for t,h,d,col in opts:
     x += cw + Inches(0.2)
 box(s, Inches(0.7), Inches(6.0), Inches(11.92), Inches(0.75), BG2, LINE, rounded=True)
 tb(s, Inches(0.7), Inches(6.0), Inches(11.92), Inches(0.75),
-   [("시작하기 가이드 · 사용자/관리자 매뉴얼 — github.com/boanlab/gShare",{"size":15,"color":TEAL,"bold":True})],
+   [("시작하기 가이드 · 사용자/관리자 매뉴얼 — github.com/Ayush-Singh986/gShare",{"size":15,"color":TEAL,"bold":True})],
    align=PP_ALIGN.CENTER, anchor=MSO_ANCHOR.MIDDLE)
 
 # ───────────────────────── 12. Closing ─────────────────────────
@@ -329,7 +329,7 @@ tb(s, Inches(0.9), Inches(2.0), Inches(11.5), Inches(1.2),
 tb(s, Inches(0.9), Inches(3.6), Inches(11.5), Inches(1.2),
    [("GShare — 분할·전용을 한 클러스터에서, 크레딧으로 과금하고, 유휴는 자동 회수.",{"size":20,"color":BRAND})])
 tb(s, Inches(0.9), Inches(5.6), Inches(11.5), Inches(0.6),
-   [("github.com/boanlab/gShare · Apache-2.0",{"size":16,"color":MUTED})])
+   [("github.com/Ayush-Singh986/gShare · Apache-2.0",{"size":16,"color":MUTED})])
 
 out="/home/jn/gShare/docs/gshare.pptx"
 prs.save(out)

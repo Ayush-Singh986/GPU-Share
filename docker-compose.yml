@@ -29,7 +29,7 @@ services:
       retries: 10
 
   gshare-api:
-    image: ${REGISTRY:-docker.io}/${ORG:-boanlab}/gshare-backend:${TAG:-latest}
+    image: ${REGISTRY:-docker.io}/${ORG:-Ayush-Singh986}/gshare-backend:${TAG:-latest}
     build: ./backend
     command: sh -c "alembic upgrade head && uvicorn app.main:app --host 0.0.0.0 --port 8080 --proxy-headers --forwarded-allow-ips=*"
     environment:
@@ -60,7 +60,7 @@ services:
       - ./deploy/clusters:/run/gshare/clusters:ro
 
   gshare-worker:
-    image: ${REGISTRY:-docker.io}/${ORG:-boanlab}/gshare-backend:${TAG:-latest}
+    image: ${REGISTRY:-docker.io}/${ORG:-Ayush-Singh986}/gshare-backend:${TAG:-latest}
     build: ./backend
     command: python -m app.workers.runner
     environment:
@@ -74,7 +74,7 @@ services:
       - ./deploy/clusters:/run/gshare/clusters:ro
 
   gshare-frontend:
-    image: ${REGISTRY:-docker.io}/${ORG:-boanlab}/gshare-frontend:${TAG:-latest}
+    image: ${REGISTRY:-docker.io}/${ORG:-Ayush-Singh986}/gshare-frontend:${TAG:-latest}
     build: ./frontend
     depends_on: [gshare-api]
     ports: ["8000:80"]

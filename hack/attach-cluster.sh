@@ -225,7 +225,7 @@ r kubectl annotate ns gshare-system \
   meta.helm.sh/release-name=gshare meta.helm.sh/release-namespace=gshare-system --overwrite >/dev/null
 KUBECONFIG="$KUBECONFIG_FILE" helm upgrade -i gshare "$CHART" -n gshare-system \
   -f "$REPO_ROOT/deploy/values/dataplane.yaml" \
-  --set global.imageRegistry=docker.io/boanlab \
+  --set global.imageRegistry=docker.io/Ayush-Singh986 \
   --set images.operator.tag="$OPERATOR_TAG" \
   --set operator.clusterId="$CLUSTER_ID" \
   --set operator.controlPlaneUrl="$CONTROL_PLANE" \

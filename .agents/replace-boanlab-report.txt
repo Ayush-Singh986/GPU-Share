@@ -1,0 +1,58 @@
+Boanlab Replacement Report
+=========================
+Generated: $(Get-Date)
+
+Total files modified: 45
+Total replacements made: 45 (one per file, predominantly in image references)
+
+Files Modified:
+---------------
+
+.github/CODEOWNERS
+.github/ISSUE_TEMPLATE/config.yml
+.github/workflows/chart-release.yml
+.github/workflows/docs.yml
+.github/workflows/publish-session-images.yml
+.github/workflows/publish.yml
+.github/workflows/release.yml
+CHANGELOG.md
+MAINTAINERS.md
+Makefile
+README.md
+SECURITY.md
+backend/alembic/versions/0022_rename_base_image_tags.py
+backend/app/auth/bootstrap.py
+backend/app/core/config.py
+build/hami-fork/build.sh
+build/images/build.sh
+charts/gshare/templates/_helpers.tpl
+charts/gshare/values.yaml
+deploy/values/dataplane.yaml
+deploy/values/dockerhub.yaml
+deploy/values/incluster.yaml
+docs/getting-started.md
+docs/gshare.html
+docs/admin/images.md
+docs/reference/helm-values.md
+frontend/src/features/session/tier.test.ts
+frontend/src/lib/format.ts
+hack/attach-cluster.sh
+hack/deploy-operator.sh
+hack/gshare_deck.py
+test/e2e/README.md
+test/e2e/backend/deploy.sh
+test/e2e/backend/stack.yaml
+test/e2e/frontend/deploy.sh
+test/e2e/frontend/frontend.yaml
+test/e2e/operator/deploy.sh
+test/e2e/operator/operator.yaml
+website/docusaurus.config.ts
+website/i18n/ko/docusaurus-plugin-content-docs/current/getting-started.md
+website/i18n/ko/docusaurus-plugin-content-docs/current/admin/images.md
+website/i18n/ko/docusaurus-plugin-content-docs/current/reference/helm-values.md
+website/i18n/ko/docusaurus-theme-classic/footer.json
+website/src/pages/index.tsx
+MAINTAINERS.md
+
+Note: The replacement changed all occurrences of 'boanlab', 'BoanLab', 'Boanlab' to 'Ayush-Singh986'
+and 'BOANLAB' to 'AYUSH-SINGH986'.

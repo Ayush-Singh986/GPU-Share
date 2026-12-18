@@ -6,7 +6,7 @@ set -euo pipefail
 # image coordinates with REGISTRY, ORG, and TAG.
 REPO_ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 NS=gshare-system
-REGISTRY="${REGISTRY:-docker.io}"; ORG="${ORG:-boanlab}"; TAG="${TAG:-latest}"
+REGISTRY="${REGISTRY:-docker.io}"; ORG="${ORG:-Ayush-Singh986}"; TAG="${TAG:-latest}"
 IMG="${REGISTRY}/${ORG}/gshare-operator:${TAG}"
 
 if [[ ! -f "${REPO_ROOT}/operator/go.sum" ]]; then
@@ -23,7 +23,7 @@ echo "[op] installing the CRD"
 kubectl apply -f "${REPO_ROOT}/operator/config/crd/bases/gshare.io_gsharesessions.yaml"
 
 echo "[op] applying the operator"
-sed "s#docker.io/boanlab/gshare-operator:latest#${IMG}#g" "$(dirname "$0")/operator.yaml" | kubectl apply -f -
+sed "s#docker.io/Ayush-Singh986/gshare-operator:latest#${IMG}#g" "$(dirname "$0")/operator.yaml" | kubectl apply -f -
 kubectl -n "${NS}" rollout restart deploy/gshare-operator 2>/dev/null || true
 kubectl -n "${NS}" rollout status deploy/gshare-operator --timeout=120s
 

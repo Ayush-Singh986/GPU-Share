@@ -18,7 +18,7 @@ title: 시작하기
 ## 0. 저장소 클론 및 사전 조건
 
 ```bash
-git clone [https://github.com/boanlab/gShare.git](https://github.com/boanlab/gShare.git) && cd gShare
+git clone [https://github.com/Ayush-Singh986/gShare.git](https://github.com/Ayush-Singh986/gShare.git) && cd gShare
 ```
 
 | 구분 | 요구 사항 |
@@ -26,7 +26,7 @@ git clone [https://github.com/boanlab/gShare.git](https://github.com/boanlab/gSh
 | A. 로컬 둘러보기 | Docker 및 Docker Compose |
 | B. 실제 배포 | 대상 클러스터가 지정된 `kubectl`, `helm` v3, Kubernetes 클러스터.<br>(GPU 세션 실행 시: NVIDIA 런타임, HAMi, 기본 StorageClass, ingress-nginx 필요) |
 
-이미지를 직접 빌드할 필요는 없습니다. 관련 구성 요소는 `boanlab/gshare-{backend,operator,frontend}:latest` 공개 이미지로 제공됩니다. 소스 코드를 직접 수정한 경우에만 빌드를 진행합니다 (부록 참조).
+이미지를 직접 빌드할 필요는 없습니다. 관련 구성 요소는 `Ayush-Singh986/gshare-{backend,operator,frontend}:latest` 공개 이미지로 제공됩니다. 소스 코드를 직접 수정한 경우에만 빌드를 진행합니다 (부록 참조).
 
 ---
 

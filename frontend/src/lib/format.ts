@@ -118,7 +118,7 @@ export function runwayLabel(h: number): string {
 }
 
 /** An image reference without its registry host: `10.10.0.162:5000/gshare-session:pytorch2.8` and
- *  `docker.io/boanlab/gshare-session:pytorch2.8` both read as `gshare-session:pytorch2.8`. The host
+ *  `docker.io/Ayush-Singh986/gshare-session:pytorch2.8` both read as `gshare-session:pytorch2.8`. The host
  *  is deployment plumbing, not something a person reading a session needs. */
 export function shortImageRef(ref?: string | null): string {
   if (!ref) return '';

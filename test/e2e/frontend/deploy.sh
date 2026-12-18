@@ -6,7 +6,7 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "$0")/../.." && pwd)"
 NS=gshare-system
 FE="${REPO_ROOT}/frontend"
-REGISTRY="${REGISTRY:-docker.io}"; ORG="${ORG:-boanlab}"; TAG="${TAG:-latest}"
+REGISTRY="${REGISTRY:-docker.io}"; ORG="${ORG:-Ayush-Singh986}"; TAG="${TAG:-latest}"
 IMG="${REGISTRY}/${ORG}/gshare-frontend:${TAG}"
 
 # Generate the lockfile in a node container when it is missing.
@@ -21,7 +21,7 @@ make -C "${REPO_ROOT}" image-frontend REGISTRY="${REGISTRY}" ORG="${ORG}" TAG="$
 docker push "${IMG}"
 
 echo "[fe] applying the Deployment, Service, and Ingress"
-sed "s#docker.io/boanlab/gshare-frontend:latest#${IMG}#g" "$(dirname "$0")/frontend.yaml" | kubectl apply -f -
+sed "s#docker.io/Ayush-Singh986/gshare-frontend:latest#${IMG}#g" "$(dirname "$0")/frontend.yaml" | kubectl apply -f -
 kubectl -n "${NS}" rollout restart deploy/gshare-frontend 2>/dev/null || true
 kubectl -n "${NS}" rollout status deploy/gshare-frontend --timeout=120s
 

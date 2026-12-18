@@ -5,7 +5,7 @@ title: Helm 값
 
 # Helm 값 (Values)
 
-gShare 배포를 위한 Helm 차트는 `charts/gshare` 경로에 위치합니다. 아래 모든 키는 [`values.yaml`](https://github.com/boanlab/gshare/blob/main/charts/gshare/values.yaml) 파일에 주석으로 상세히 설명되어 있으며, `deploy/values/` 디렉터리에서 환경별 완성된 오버레이 예시 구성을 확인할 수 있습니다 (`incluster.yaml`: 올인원 구성, `dockerhub.yaml`: 외부 데이터 계층 기반 프로덕션 구성, `domain.example.yaml`: 모든 선택 항목 포함 구성).
+gShare 배포를 위한 Helm 차트는 `charts/gshare` 경로에 위치합니다. 아래 모든 키는 [`values.yaml`](https://github.com/Ayush-Singh986/gshare/blob/main/charts/gshare/values.yaml) 파일에 주석으로 상세히 설명되어 있으며, `deploy/values/` 디렉터리에서 환경별 완성된 오버레이 예시 구성을 확인할 수 있습니다 (`incluster.yaml`: 올인원 구성, `dockerhub.yaml`: 외부 데이터 계층 기반 프로덕션 구성, `domain.example.yaml`: 모든 선택 항목 포함 구성).
 
 ## 최상위 설정 (Top-level)
 
@@ -36,7 +36,7 @@ gShare 배포를 위한 Helm 차트는 `charts/gshare` 경로에 위치합니다
 | `buildRegistry` | `""` | 콘솔 빌드 이미지 저장용 레지스트리 접두어 |
 | `auditRetentionDays` | `180` | 감사 로그 보관 기간 (일 단위, `0` 설정 시 자동 정리 비활성화) |
 | `nodeStaleSec` | `300` | 노드가 오프라인 상태로 전환되는 하트비트 타임아웃 시간 (초) |
-| `seedSessionImages` | `true` | 기본 `boanlab/gshare-session` 이미지 카탈로그 자동 등록 여부 |
+| `seedSessionImages` | `true` | 기본 `Ayush-Singh986/gshare-session` 이미지 카탈로그 자동 등록 여부 |
 | `gpuPacking` | `binpack` | GPU 워크로드 분할 배치 전략 (`binpack`: 집약 배치, `spread`: 분산 배치) |
 | `volumeReclaimGraceHours` | `24` | 삭제 처리된 볼륨의 데이터 임시 보관 시간 (시간 단위) |
 | `forwardedAllowIps` | `*` | Uvicorn이 `X-Forwarded-*` 헤더를 신뢰할 피어 IP (`--forwarded-allow-ips`, 프로덕션 환경에서는 Ingress Controller IP 대역으로 제한 권장) |

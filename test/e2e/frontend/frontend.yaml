@@ -1,6 +1,6 @@
 # The console: the SPA served by nginx with /api proxied, exposed through ingress-nginx on NodePort
 # 30080.
-# deploy.sh rewrites docker.io/boanlab/gshare-frontend:latest to ${REGISTRY}/${ORG}/…:${TAG}.
+# deploy.sh rewrites docker.io/Ayush-Singh986/gshare-frontend:latest to ${REGISTRY}/${ORG}/…:${TAG}.
 ---
 apiVersion: apps/v1
 kind: Deployment
@@ -13,7 +13,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: docker.io/boanlab/gshare-frontend:latest
+          image: docker.io/Ayush-Singh986/gshare-frontend:latest
           imagePullPolicy: Always
           ports: [ { containerPort: 80, name: http } ]
           readinessProbe:

@@ -79,7 +79,7 @@ api:
   # Seconds without an operator inventory report before a node is marked offline (and back to
   # ready when reports resume). super_admins are notified on each transition.
   nodeStaleSec: 300
-  # Seed the boanlab/gshare-session catalog images at startup. Sites serving session images
+  # Seed the Ayush-Singh986/gshare-session catalog images at startup. Sites serving session images
   # from a private registry register them by hand and set this to false.
   seedSessionImages: true
   # Placement policy for fractional GPU slices when several cards fit: binpack | spread.

@@ -43,7 +43,7 @@ title: 이미지
 
 ## 시드 이미지
 
-`api.seedSessionImages` 옵션이 활성화된 경우(기본값), 시스템 시작 시 CUDA 12.4/12.5 계열 및 Blackwell 12.8/12.9 계열용 `boanlab/gshare-session` 이미지가 카탈로그에 기본(시드)으로 등록됩니다. 단, 해당 태그 이미지는 릴리스 배포 워크플로가 정상 완료된 이후에만 Docker Hub에 생성되어 이용 가능합니다.
+`api.seedSessionImages` 옵션이 활성화된 경우(기본값), 시스템 시작 시 CUDA 12.4/12.5 계열 및 Blackwell 12.8/12.9 계열용 `Ayush-Singh986/gshare-session` 이미지가 카탈로그에 기본(시드)으로 등록됩니다. 단, 해당 태그 이미지는 릴리스 배포 워크플로가 정상 완료된 이후에만 Docker Hub에 생성되어 이용 가능합니다.
 
 Blackwell GPU 플릿 환경에서는 CUDA 12.8 이상 계열이 필수입니다. 호환되지 않는 이전 버전의 이미지를 사용하는 경우 세션 시작 전에 `incompatible_image` 오류와 함께 차단됩니다. 이는 컨테이너가 생성된 후 GPU를 인식하지 못하는 문제를 사전에 방지하기 위한 정상적인 동작입니다.
 

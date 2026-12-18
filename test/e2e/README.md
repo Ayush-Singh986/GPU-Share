@@ -43,7 +43,7 @@ test/e2e/
 - `kubectl` pointed at the target context, `helm` v3, a default StorageClass, ingress-nginx.
 - `docker` on the build host, logged in to a registry the cluster can pull from. Override
   the coordinates with `REGISTRY`, `ORG`, and `TAG`; the default is
-  `docker.io/boanlab/*:latest`.
+  `docker.io/Ayush-Singh986/*:latest`.
 
 ## Running
 
