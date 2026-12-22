@@ -1,13 +1,13 @@
 # Maintainers
 
-GShare is developed at [Ayush-Singh986](https://github.com/Ayush-Singh986), Dankook University.
+GShare is developed at [Ayush-Singh986](https://github.com/Ayush-Singh986).
 
-| Name | GitHub | Area |
+| Name | GitHub | Email |
 |---|---|---|
-| Ayush-Singh986 | [@namjh](https://github.com/Ayush-Singh986) | Overall project, control plane, operator |
+| Ayush-Singh986 | [@Ayush-Singh986](https://github.com/Ayush-Singh986) | ayush2003sing@gmail.com |
 
 Maintainers review pull requests, cut releases, and handle security reports sent to
-<namjh@dankook.ac.kr>.
+security@ayush-singh986.dev.
 
 ## Becoming a maintainer
 
@@ -17,7 +17,7 @@ maintainer. Nomination and approval happen in a public issue.
 
 ## Areas
 
-Ownership is advisory — it tells you who to ping, not who is allowed to change what.
+Ownership is advisory ï¿½ it tells you who to ping, not who is allowed to change what.
 
 | Path | Owner |
 |---|---|
