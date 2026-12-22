@@ -1,6 +1,6 @@
 # Maintainers
 
-GShare is developed at [Ayush-Singh986](https://github.com/Ayush-Singh986).
+GPU-Share is developed and maintained by [Ayush-Singh986](https://github.com/Ayush-Singh986).
 
 | Name | GitHub | Email |
 |---|---|---|
@@ -17,7 +17,7 @@ maintainer. Nomination and approval happen in a public issue.
 
 ## Areas
 
-Ownership is advisory � it tells you who to ping, not who is allowed to change what.
+Ownership is advisory - it tells you who to ping, not who is allowed to change what.
 
 | Path | Owner |
 |---|---|
